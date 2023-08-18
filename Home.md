@@ -11,4 +11,8 @@ To program that board, you need to use DFU mode and raise switch 3. I find I usu
 
 Speaking of Platform I/O, I was unable to make the serial port work reliably, so this project uses the Arduino IDE with the STM32 board package. However, there have been some odd problems (probably mitigated) with the USB serial support even with the Arduino IDE setup.
 
+Video
+===
+[![IMG Video]http://youtube.com/v0/mtRIymMLkuw/0.jp](https://www.youtube.com/watch?v=mtRIymMLkuw)
+
 
