@@ -16,3 +16,6 @@ Video
 [![IMAGE Video](http://img.youtube.com/vi/mtRIymMLkuw/0.jpg)](https://www.youtube.com/watch?v=mtRIymMLkuw)
 
 
+The terminal program in the video is Minicom running with Cool-Retro-Terminal.
+
+
