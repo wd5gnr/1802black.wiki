@@ -13,6 +13,6 @@ Speaking of Platform I/O, I was unable to make the serial port work reliably, so
 
 Video
 ===
-[![IMG Video]http://youtube.com/v0/mtRIymMLkuw/0.jp](https://www.youtube.com/watch?v=mtRIymMLkuw)
+[![IMAGE Video]http://youtube.com/v0/mtRIymMLkuw/0.jp](https://www.youtube.com/watch?v=mtRIymMLkuw)
 
 
