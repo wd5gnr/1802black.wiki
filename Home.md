@@ -1,7 +1,7 @@
 Welcome to the 1802black wiki!
 ===
 
-This code should run on any STM32F "blackpill" style board. It will nearly fill at 128K device, but I use a 256K device. In particular: [this one](https://www.amazon.com/dp/B07XBWGF9M).
+This code should run on any STM32F "blackpill" style board. It will nearly fill at 128K device, but I use a 256K device. In particular: [this one](https://www.amazon.com/dp/B07XBWGF9M). There is a Raspberry Pi Pico version in the pico branch. This is likely to become the main branch in the future.
 
 You don't need any additional hardware, although I plan to have it support the KIM UNO hardware soon, optionally.
 
